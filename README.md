@@ -11,7 +11,9 @@ The following dependencies are required to run the application:
 
 ## Installation
 Install the necessary packages using the following command:
+```bash
 pip install customtkinter pyautogui
+```
 
 ## Usage
 1. Configure your desired coordinate ranges in the "Width" and "Height" input fields.
