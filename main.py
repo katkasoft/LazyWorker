@@ -22,8 +22,9 @@ def work_loop():
         y = [int(height_from_input.get()), int(height_to_input.get())]
         random_x = random.randint(*x)
         random_y = random.randint(*y)
+        random_duration = random.randint(1,10)
         try:
-            pyautogui.moveTo(random_x, random_y)
+            pyautogui.moveTo(random_x, random_y, duration=random_duration)
         except Exception as e:
             print("Error: ", e)
         for _ in range(int(interval_input.get())):
